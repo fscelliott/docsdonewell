@@ -8,7 +8,7 @@ modified_time: '2025-02-25T00:00:00.000Z'
 
 I'm already using LLMs in my docs writing process in an ad-hoc way, and I strongly suspect that LLMs will be a core, structured part of my docs writing tools in the near future. So to test the waters with my client [Sensible](https://www.sensible.so/), I've lately been prompting LLMs to (1) update my existing docs and (2) generate technical blog posts based on my docs.
 
-Spoiler alert: at the moment, I've been more successful with #2 than #1. Chat GPT kept putting its grabby little hands on parts of the doc I *didn't* want it to update -- like editing a hasty intern. Claude did better.
+Spoiler alert: at the moment, I've been more successful with #2 than #1.  Claude did better than Chat GPT.
 
 ## 1. Chat GPT unreliably updated my developer docs; Claude did well
 
