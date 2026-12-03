@@ -2,7 +2,7 @@
 title: Building AI doc toolchains with Claude skills
 ---
 
-I've been building out some powerful AI-assisted docs toolchain infrastructure recently. Some random observations:
+I've been building out some powerful AI-assisted docs toolchain infrastructure recently for my client Sensible -- about ten Claude Code skills, plus style guides and templates. And the crazy thing is, they really do seem to work well! (If you've been wondering what "using AI for docs" actually looks like under the hood, scroll down for the directory tree.) Some random observations:
 
 - Claude's plugins are amazing! Especially the official `/skill-creator` and `/code-simplifier` plugins. I need to check out the official `brainstorming` skill next.
 - You know how the term "task switching" is in our workplace lexicon? I want to add "pace switching" too. It's the feeling of working with AI on something blazingly fast, and then abruptly slowing down to carefully check and correct its work. It's like stumbling off a moving walkway sometimes.

@@ -6,14 +6,9 @@ author: frances
 modified_time: '2025-02-25T00:00:00.000Z'
 ---
 
-I'm already using LLMs in my docs writing process in an ad-hoc way, and I strongly suspect that LLMs will be a core, structured part of my docs writing tools in the near future. Doc platforms like [theneo](https://www.theneo.io/) already advertise AI-generated API docs. (Note to self: I've got to test out Theneo soon!)
+I'm already using LLMs in my docs writing process in an ad-hoc way, and I strongly suspect that LLMs will be a core, structured part of my docs writing tools in the near future. So to test the waters with my client [Sensible](https://www.sensible.so/), I've lately been prompting LLMs to (1) update my existing docs and (2) generate technical blog posts based on my docs.
 
-To test the waters with my client [Sensible](https://www.sensible.so/), I've lately been prompting LLMs to:
-
-1. update my documentation   
-2. generate technical blog posts based on my documentation.
-
-Spoiler alert: at the moment, I've been more successful with #2 than #1. I'll dive into it briefly:
+Spoiler alert: at the moment, I've been more successful with #2 than #1. Chat GPT kept putting its grabby little hands on parts of the doc I *didn't* want it to update -- like editing a hasty intern. Claude did better.
 
 ## 1. Chat GPT unreliably updated my developer docs; Claude did well
 
@@ -150,4 +145,6 @@ The post's content seemed basically sound, though its structure was a bit list-h
 So all in all, I'll be using AIs for writing blog posts in the near future, while taking a more cautious exploratory approach with AIs and docs. Now, I'm aware I'm biased: I'm a documentarian first and foremost, so I hold my docs to a higher standard of accuracy than I do feature-release blog post announcements. That said, I'm fairly confident my results also mimic others' experience. LLMs are better at writing generalized content and can still fall down in situations where rigorous, detailed accuracy is important.
 
 Next up, I'll post about my efforts to systematize writing AI-assisted blog posts using a paid Claude account.
+
+P.S. Doc platforms like [theneo](https://www.theneo.io/) already advertise AI-generated API docs. (Note to self: I've got to test out Theneo soon!)
 

@@ -6,6 +6,8 @@ author: frances
 modified_time: '2023-10-25T00:00:00.000Z'
 ---
 
+*Update, 2026: Ha, a bunch of these exist now, and I've even built a few myself (see [Building deterministic testing harness for AI-generated docs](/2026/10/29/ai-test-harness.html) and [Building AI doc toolchains with Claude skills](/2026/03/10/micropost-claude-skills.html)). Here's the original 2023 wishlist.*
+
 I'm currently writing some SDK docs from scratch, and it got me thinking about my wishlist for LLM-powered doc-authoring tools for SDKs and APIs. Ignoring questions of current feasibility and in no particular order, I'd love to see:
 
 ## Rewrite SDK docs in other languages

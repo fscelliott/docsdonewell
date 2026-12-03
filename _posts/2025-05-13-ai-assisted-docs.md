@@ -11,7 +11,9 @@ modified_time: '2025-05-08T09:55:00.001-08:00'
 
 ---
 
-Here are the results of my experiments with prompting an AI to write reference docs for a custom extension to a rather niche, obscure scripting language (JsonLogic).
+*Update, 2026: Whew, models have come a long way since this test -- see [Wow, all my old LLM experiments are now invalid](/2026/02/19/november-moment.html). I'm leaving this up as a snapshot.*
+
+Here are the results of my experiments with prompting an AI to write reference docs for a custom extension to a rather niche, obscure scripting language (JsonLogic). If your product has its own config syntax or custom operators (most dev tools I've documented do!), this one's for you.
 
 TLDR: The AI performed poorly. It hallucinated heavily about the niche language, to the extent that its code examples were worse than useless. This is in contrast to the success I've had with basic code examples in well-known languages like Python.
 
