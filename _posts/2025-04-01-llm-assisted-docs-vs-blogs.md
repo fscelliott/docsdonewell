@@ -6,6 +6,8 @@ author: frances
 modified_time: '2025-02-25T00:00:00.000Z'
 ---
 
+*Update, 2026: Whew, models have come a long way since these experiments -- see [Wow, all my old LLM experiments are now invalid](/2026/02/19/november-moment.html). I'm leaving this up as a snapshot.*
+
 I'm already using LLMs in my docs writing process in an ad-hoc way, and I strongly suspect that LLMs will be a core, structured part of my docs writing tools in the near future. So to test the waters with my client [Sensible](https://www.sensible.so/), I've lately been prompting LLMs to (1) update my existing docs and (2) generate technical blog posts based on my docs.
 
 Spoiler alert: at the moment, I've been more successful with #2 than #1.  Claude did better than Chat GPT.

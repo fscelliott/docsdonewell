@@ -7,6 +7,8 @@ author: frances
 modified_time: '2025-05-20T00:00:00.000-08:00'
 ---
 
+*Update, 2026: Whew, models have come a long way since this walkthrough -- see [Wow, all my old LLM experiments are now invalid](/2026/02/19/november-moment.html). I'm leaving this up as a snapshot.*
+
 Here's a short video tour of how I've configured Claude with style guides and a knowledge base to automate some of my more formulaic developer advocate tutorials for my client [Sensible](https://www.sensible.so/). TLDR: Claude roughly halved the time I'd normally spend on a post like this, but there's still a substantial editorial process (I list every fix below the video). It's quite off-the-cuff and informal, so don't go looking for production polish in this one!
 
 

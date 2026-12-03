@@ -7,6 +7,8 @@ modified_time: '2023-03-09T00:00:00.000Z'
 
 ---
 
+*Update, 2026: Whew, models have come a long way since this review -- see [Wow, all my old LLM experiments are now invalid](/2026/02/19/november-moment.html). I'm leaving this up as a snapshot.*
+
 Recently I investigated a few AI-powered tools for writing developer documentation, prompted by existential ~~dread~~ curiosity: will AI replace documentarians? My initial answer is no; we still need humans to write high-quality developer docs, but tools like GPT will absolutely change how we write. And I think that's a good thing! I'm encouraged by early research on AI's transformative role, such as those that found that ["separate studies of both writers and programmers find 50% increases in productivity with AI, and higher performance and satisfaction"](https://twitter.com/emollick/status/1631397931604488194).
 
 (The other reason: I had a front-row seat in GPT's popularity rise; I documented a GPT-3 powered tool from my client Sensible back in December 2022, just before GPT's explosive entry into the public imagination, and I was immediately stunned by its potential compared to other AI tools I've documented in the past. So I was pretty excited to see what large language models (LLMs) could do for generating documentation.)
