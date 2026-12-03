@@ -1,12 +1,12 @@
 ---
 layout: single
-title: Overhauling docs for product-lead growth
+title: Overhauling docs for product-led growth
 date: '2024-02-28T00:00:00.000Z'
 author: frances
 modified_time: '2024-04-18T00:00:00.000Z'
 ---
 
-One of my pleasures as a founding writer at startups is restructuring the docs as the product improves.  Self-serve developer tools are fun to document, because the incentives to create well-designed features usually lead to more beautiful docs that are satisfying to revise.
+One of my pleasures as a founding writer at startups is restructuring the docs as the product improves. After all, if the product gets easier to self-serve but the docs don't change, new users still get routed down the old, harder path! Self-serve developer tools are fun to document, because the incentives to create well-designed features usually lead to more beautiful docs that are satisfying to revise.
 
 I got a chance to overhaul the docs for my client Sensible recently because they've added some excellent self-serve features for developers, including:
 

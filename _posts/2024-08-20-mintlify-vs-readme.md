@@ -6,7 +6,7 @@ author: frances
 modified_time: '2024-08-21T00:00:00.000Z'
 ---
 
-Here are my brief impressions after investigating a migration from the Readme docs platform to Mintlify for one of my clients, [Sensible](https://sensible.so/).
+Here are my brief impressions (as of August 2024) after investigating a migration from the Readme docs platform to Mintlify for one of my clients, [Sensible](https://sensible.so/). Spoiler alert: I stuck with Readme, because going from lax MD to strict MDX was going to mean a manual, line-by-line effort to fix errors. But Mintlify won on several fronts, especially its LLM-powered search, so it was a closer call than that sounds.
 
 ### Mintlify pros:
 

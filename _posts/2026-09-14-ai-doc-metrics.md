@@ -2,7 +2,7 @@
 title: Tooling tidbits for AI-generated docs
 ---
 
-My Claude doc-generating skills are in decent, workable shape, but I'm feeling inspired to do more after listening to a recent podcast from I'd Rather Be Writing -- [Orchestrating docs instead of writing them yourself — podcast with Sarah Deaton of Anthropic](https://idratherbewriting.com/blog/podcast-deaton-anthropic-tw-automation).
+My Claude doc-generating skills are in decent, workable shape, but I'm feeling inspired to do more after listening to a recent podcast from I'd Rather Be Writing -- [Orchestrating docs instead of writing them yourself — podcast with Sarah Deaton of Anthropic](https://idratherbewriting.com/blog/podcast-deaton-anthropic-tw-automation). The idea that stuck with me most: AI enables whole new categories of docs metrics, like "time to self-heal" (more on that at the bottom).
 
 Just some quick bullet points of stuff I want to remember and maybe incorporate into my docs toolchains:
 

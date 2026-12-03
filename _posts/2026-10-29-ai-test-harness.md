@@ -2,7 +2,7 @@
 title: "Building deterministic testing harness for AI-generated docs"
 ---
 
-LLMs don't write quality developer docs without a ton of deterministic guardrails *and* human near the loop or human in the loop. That's what I hear from those neck-deep in inventing AI doc gen best practices, and I agree. I've already introduced deterministic tests into my AI doc gen workflows to a certain extent, but after reading the book [Docs as Test](https://www.docsastests.com/), I'm getting a lot more granular and systematic:
+LLMs don't write quality developer docs without a ton of deterministic guardrails *and* human near the loop or human in the loop. That's what I hear from those neck-deep in inventing AI doc gen best practices, and I agree. So when people ask how anyone can trust AI-generated docs, my answer is: you test them, and you test them before they even get to a human reviewer. I've already introduced deterministic tests into my AI doc gen workflows to a certain extent, but after reading the book [Docs as Test](https://www.docsastests.com/), I'm getting a lot more granular and systematic:
 
 ### Embedded tests in docs
 It was a revelatory thought at the time that now seems perfectly obvious: I'm  introducing deterministic, in-line tests embedded as HTML comments into my docs so a test runner can verify before the docs even come to my review. My doc gen workflows generate an example to test a code change, generate a test based on the example, then if they pass Jev critera, embed them into the generated docs. The embedded test-as-comments show up in my docs Github repository so they can trigger GitHub actions, but they're stripped from the published site; they don't muddy the rendered or raw Markdown view for humans or agents.

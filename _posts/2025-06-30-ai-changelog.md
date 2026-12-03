@@ -4,7 +4,9 @@ title: Mixed results with AI-assisted changelogs
 author: frances
 ---
 
-Recently I experimented with prompting Claude to generate new-feature release announcements based on docs and past changelog examples.
+*Update, 2026: Whew, models have come a long way since these experiments -- see [Wow, all my old LLM experiments are now invalid](/2026/02/19/november-moment.html). I'm leaving this up as a snapshot.*
+
+Recently I experimented with prompting Claude to generate new-feature release announcements based on docs and past changelog examples. Can AI write your release notes? Kinda.
 
 I found a pattern consistent with my other experiments: AI-generated changelogs are fine for higher-level, less technical announcements, and fairly unsatisfactory for more technical or detailed announcements.
 
