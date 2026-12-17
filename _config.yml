@@ -22,7 +22,7 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: Developer experience consultant and technical writer
+title: Developer experience consultant and documentation engineer
 #title: docs done well
 email: fsc.elliott@gmail.com
 description: Developer experience and docs
@@ -91,7 +91,7 @@ social:
 author:
   name: "Frances Elliott"
   avatar: "/assets/images/bio-photo.jpg" 
-  bio: "Writing developer docs for humans & LLMs. Former software dev project management. I use this space to reflect personally on my work challenges and accomplishments. Welcome to my intentionally minimalist site!"
+  bio: "Writing developer docs for humans & LLMs; consulting on developer experience and agentic experience. Former software dev project management. I use this space to reflect personally on my work challenges and accomplishments. Welcome to my intentionally minimalist site!"
   linkedin: "frances-elliott"
   github: "fscelliott"
   
